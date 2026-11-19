@@ -6,6 +6,8 @@ import UserMenu from '@/components/UserMenu';
 import { ErrorBoundary } from '@/components/ui/error-boundary';
 import '@/theme.css';
 
+const BOOKLEAF_LOGO = "data:image/jpeg;base64,REPLACE_ME";
+
 export default function OwnerLayout() {
   const { navItems, displayName } = useOwnerLayoutData();
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -28,8 +30,11 @@ export default function OwnerLayout() {
       )}
       <aside className={"sidebar" + (mobileOpen ? " mobile-open" : "")}>
         <div className="brand">
-          <span className="brand-mark" aria-hidden="true">B</span>
-          <span className="brand-name">BookLeaf Royalty</span>
+          <img
+            className="bookleaf-logo"
+            src={BOOKLEAF_LOGO}
+            alt="BookLeaf Publishing"
+          />
         </div>
         <nav className="nav" aria-label="Main">
           {navItems.map((item) => (
@@ -58,7 +63,7 @@ export default function OwnerLayout() {
           >
             <ApperIcon name="Menu" size={22} />
           </button>
-          <div className="topbar-title">BookLeaf Royalty</div>
+          <div className="topbar-title">Royalty Management</div>
           <UserMenu />
         </header>
         <main id="main-content">

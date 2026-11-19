@@ -282,25 +282,17 @@ textarea {
 .brand {
   display: flex;
   align-items: center;
-  gap: var(--space-step-12);
-  padding: var(--space-8) var(--space-10) var(--space-step-32);
+  padding: 0 var(--space-6) var(--space-step-32);
 }
 
-.brand-mark {
-  width: 38px;
-  height: 38px;
-  border-radius: var(--radius-xs);
-  background: var(--color-brand);
-  color: var(--color-text-on-brand);
-  display: grid;
-  place-items: center;
-  font-weight: var(--font-weight-strong);
-  font-size: var(--font-size-title-sm);
-}
-
-.brand-name {
-  font-size: var(--font-size-title-sm);
-  font-weight: var(--font-weight-strong);
+.bookleaf-logo {
+  display: block;
+  width: min(100%, 190px);
+  height: auto;
+  aspect-ratio: 360 / 162;
+  object-fit: contain;
+  background: var(--color-surface-raised);
+  border-radius: var(--radius-md);
 }
 
 .nav {
@@ -400,7 +392,7 @@ textarea {
 .btn {
   min-height: 44px;
   border: 1px solid var(--color-border-control);
-  border-radius: var(--radius-step-8);
+  border-radius: var(--radius-sm);
   padding: 0 var(--space-step-16);
   background: var(--color-surface-raised);
   color: var(--color-text-primary);
@@ -890,7 +882,11 @@ textarea {
 
   .brand {
     justify-content: flex-start;
-    padding-inline: var(--space-10);
+    padding-inline: var(--space-6);
+  }
+
+  .bookleaf-logo {
+    width: min(100%, 210px);
   }
 
   .mobile-menu-button {
