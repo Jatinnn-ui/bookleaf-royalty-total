@@ -72,7 +72,9 @@
   --color-surface-base: #f6f5f5;
   --color-surface-strong: #605e5e;
   --color-brand: #f16876;
+  --color-border: #dedddd;
   --color-border-control: #bdbbbb;
+  --overlay-scrim: rgba(0, 0, 0, 0.42);
   --color-success: #237a4b;
   --color-success-bg: #e8f5ed;
   --color-success-foreground: #103b24;
@@ -186,7 +188,9 @@
   --color-surface-base: #242222;
   --color-surface-strong: #8c8787;
   --color-brand: #ff8792;
+  --color-border: #4a4747;
   --color-border-control: #696565;
+  --overlay-scrim: rgba(0, 0, 0, 0.56);
   --color-success: #69b989;
   --color-success-bg: #233b2c;
   --color-success-foreground: #1f3f2a;
@@ -858,7 +862,7 @@ textarea {
     inset: 0;
     z-index: 30;
     border: 0;
-    background: rgba(0, 0, 0, 0.42);
+    background: var(--overlay-scrim);
     cursor: pointer;
   }
 
@@ -1004,80 +1008,6 @@ textarea {
   .data-table td {
     grid-template-columns: 1fr;
     gap: var(--space-6);
-  }
-}
-
-@media (max-width: 720px) {
-  .page {
-    padding: var(--space-step-20) var(--space-step-16);
-  }
-
-  .page-header {
-    flex-direction: column;
-  }
-
-  .stat-grid,
-  .detail-grid,
-  .form-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .stat-card {
-    min-height: 128px;
-  }
-
-  .table-wrap {
-    border: 0;
-    overflow: visible;
-  }
-
-  .data-table {
-    min-width: 0;
-    display: block;
-  }
-
-  .data-table thead {
-    display: none;
-  }
-
-  .data-table tbody,
-  .data-table tr,
-  .data-table td {
-    display: block;
-    width: 100%;
-  }
-
-  .data-table tr {
-    margin-bottom: var(--space-step-12);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
-    overflow: hidden;
-    background: var(--color-surface-raised);
-    box-shadow: var(--shadow-1);
-  }
-
-  .data-table td {
-    border-bottom: 1px solid var(--color-border);
-    display: grid;
-    grid-template-columns: 42% minmax(0, 58%);
-    gap: var(--space-10);
-    text-align: left !important;
-  }
-
-  .data-table td::before {
-    content: attr(data-label);
-    color: var(--color-text-tertiary);
-    font-size: var(--font-size-xs);
-    font-weight: var(--font-weight-strong);
-    text-transform: uppercase;
-  }
-
-  .data-table td:last-child {
-    border-bottom: 0;
-  }
-
-  .book-row {
-    grid-template-columns: 1fr;
   }
 }
 
