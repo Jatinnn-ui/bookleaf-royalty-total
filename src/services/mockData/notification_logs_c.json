@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "_table": {
+      "label": "Notification Log",
+      "plural": "Notification Logs",
+      "icon": "History"
+    },
+    "Name": {
+      "type": "Text",
+      "label": "Name",
+      "required": true
+    },
+    "author_c": {
+      "type": "Text",
+      "label": "Author ID"
+    },
+    "author_name_c": {
+      "type": "Text",
+      "label": "Author"
+    },
+    "email_c": {
+      "type": "Text",
+      "label": "Email"
+    },
+    "timestamp_c": {
+      "type": "DateTime",
+      "label": "Timestamp"
+    },
+    "status_c": {
+      "type": "Text",
+      "label": "Status"
+    },
+    "log_id_c": {
+      "type": "Text",
+      "label": "Log ID"
+    },
+    "message_c": {
+      "type": "Text",
+      "label": "Message"
+    }
+  },
+  "records": []
+}
