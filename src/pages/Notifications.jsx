@@ -8,7 +8,7 @@ import { toast } from 'sonner';
 import { formatLocalDate, DATE_FORMATS } from '@/utils/date';
 import '@/theme.css';
 
-export const route = { path: '/notifications', layout: 'owner', access: 'Admin_c' };
+export const route = { path: '/notifications', layout: 'owner', access: "profile === 'Admin_c'" };
 export const nav = { label: 'Summary center', icon: 'Mail' };
 
 const AF = ['Id', 'Name', 'email_c', 'author_id_c'];
