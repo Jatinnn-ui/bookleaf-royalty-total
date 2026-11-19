@@ -269,8 +269,8 @@ textarea {
 .sidebar {
   width: var(--spacing-sidebar);
   min-width: var(--spacing-sidebar);
-  background: var(--sidebar);
-  color: var(--sidebar-foreground);
+  background: var(--color-surface-raised);
+  color: var(--color-text-primary);
   padding: var(--space-step-24) var(--space-step-16);
   display: flex;
   flex-direction: column;
@@ -282,17 +282,19 @@ textarea {
 .brand {
   display: flex;
   align-items: center;
-  padding: 0 var(--space-6) var(--space-step-32);
+  padding: var(--space-step-16) var(--space-6) var(--space-step-32);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .bookleaf-logo {
   display: block;
-  width: min(100%, 190px);
+  width: min(100%, 210px);
   height: auto;
   aspect-ratio: 360 / 162;
   object-fit: contain;
   background: var(--color-surface-raised);
-  border-radius: var(--radius-md);
+  border-radius: 0;
+  content: url("/bookleaf-logo.svg");
 }
 
 .nav {
@@ -301,7 +303,7 @@ textarea {
 }
 
 .nav-link {
-  color: var(--sidebar-foreground);
+  color: var(--color-text-primary);
   opacity: 0.76;
   text-decoration: none;
   display: flex;
@@ -315,20 +317,20 @@ textarea {
 
 .nav-link:hover {
   opacity: 1;
-  background: var(--sidebar-accent);
+  background: var(--color-surface-base);
   transform: translateY(-1px);
 }
 
 .nav-link.active {
   opacity: 1;
-  background: var(--sidebar-primary);
-  color: var(--sidebar-primary-foreground);
+  background: var(--color-brand);
+  color: var(--color-text-on-brand);
 }
 
 .sidebar-footer {
   margin-top: auto;
   padding: var(--space-step-12);
-  color: var(--sidebar-foreground);
+  color: var(--color-text-tertiary);
   opacity: 0.65;
   font-size: var(--font-size-sm);
 }
