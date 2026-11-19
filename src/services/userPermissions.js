@@ -1,14 +1,16 @@
 export const PROFILE_PERMISSIONS = {
-  Admin: {
-    authors: { read: true, create: true, update: true, delete: true },
-    books: { read: true, create: true, update: true, delete: true },
-  },
-  Author: {
-    authors: { read: true, create: false, update: false, delete: false },
-    books: { read: true, create: false, update: false, delete: false },
-  },
+  Admin_c: { authors_c: 'Full', books_c: 'Full' },
+  Author_c: { authors_c: 'Read', books_c: 'Read' },
 };
 
-export function can(profile, entity, action) {
-  return Boolean(PROFILE_PERMISSIONS[profile]?.[entity]?.[action]);
+export function getProfileMeta(profile) {
+  return { name: profile, label: profile === 'Admin_c' ? 'Admin' : 'Author' };
+}
+
+export function getTableAccess(profile, table) {
+  return PROFILE_PERMISSIONS[profile]?.[table] || 'Inaccessible';
+}
+
+export function getFieldAccess() {
+  return 'Read';
 }

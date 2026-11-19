@@ -1,0 +1,140 @@
+{
+  "_meta": {
+    "_table": {
+      "label": "Author",
+      "plural": "Authors",
+      "icon": "Users"
+    },
+    "Name": {
+      "type": "Text",
+      "label": "Name",
+      "required": true
+    },
+    "email_c": {
+      "type": "Text",
+      "label": "Email"
+    },
+    "phone_c": {
+      "type": "Text",
+      "label": "Phone"
+    },
+    "city_c": {
+      "type": "Text",
+      "label": "City"
+    },
+    "joined_date_c": {
+      "type": "Date",
+      "label": "Joined date"
+    },
+    "book_count_c": {
+      "type": "Number",
+      "label": "Book count"
+    },
+    "author_id_c": {
+      "type": "Text",
+      "label": "Author ID"
+    }
+  },
+  "records": [
+    {
+      "Id": "00000000-0000-4000-8000-000000000001",
+      "Name": "Priya Sharma",
+      "email_c": "priya.sharma@email.com",
+      "phone_c": "+91-98765-43210",
+      "city_c": "Mumbai",
+      "joined_date_c": "2023-03-15",
+      "book_count_c": 2,
+      "author_id_c": "AUTH001"
+    },
+    {
+      "Id": "00000000-0000-4000-8000-000000000002",
+      "Name": "Rohit Kapoor",
+      "email_c": "rohit.kapoor@email.com",
+      "phone_c": "+91-87654-32109",
+      "city_c": "Delhi",
+      "joined_date_c": "2022-11-08",
+      "book_count_c": 2,
+      "author_id_c": "AUTH002"
+    },
+    {
+      "Id": "00000000-0000-4000-8000-000000000003",
+      "Name": "Ananya Reddy",
+      "email_c": "ananya.reddy@email.com",
+      "phone_c": "+91-76543-21098",
+      "city_c": "Hyderabad",
+      "joined_date_c": "2024-02-20",
+      "book_count_c": 1,
+      "author_id_c": "AUTH003"
+    },
+    {
+      "Id": "00000000-0000-4000-8000-000000000004",
+      "Name": "Vikram Joshi",
+      "email_c": "vikram.joshi@email.com",
+      "phone_c": "+91-65432-10987",
+      "city_c": "Pune",
+      "joined_date_c": "2023-07-12",
+      "book_count_c": 2,
+      "author_id_c": "AUTH004"
+    },
+    {
+      "Id": "00000000-0000-4000-8000-000000000005",
+      "Name": "Meera Nair",
+      "email_c": "meera.nair@email.com",
+      "phone_c": "+91-54321-09876",
+      "city_c": "Kochi",
+      "joined_date_c": "2023-01-05",
+      "book_count_c": 2,
+      "author_id_c": "AUTH005"
+    },
+    {
+      "Id": "00000000-0000-4000-8000-000000000006",
+      "Name": "Arjun Malhotra",
+      "email_c": "arjun.malhotra@email.com",
+      "phone_c": "+91-43210-98765",
+      "city_c": "Chandigarh",
+      "joined_date_c": "2024-06-01",
+      "book_count_c": 1,
+      "author_id_c": "AUTH006"
+    },
+    {
+      "Id": "00000000-0000-4000-8000-000000000007",
+      "Name": "Sneha Kulkarni",
+      "email_c": "sneha.kulkarni@email.com",
+      "phone_c": "+91-32109-87654",
+      "city_c": "Bangalore",
+      "joined_date_c": "2022-09-18",
+      "book_count_c": 3,
+      "author_id_c": "AUTH007"
+    },
+    {
+      "Id": "00000000-0000-4000-8000-000000000008",
+      "Name": "Farhan Sheikh",
+      "email_c": "farhan.sheikh@email.com",
+      "phone_c": "+91-21098-76543",
+      "city_c": "Lucknow",
+      "joined_date_c": "2023-10-01",
+      "book_count_c": 1,
+      "author_id_c": "AUTH008"
+    },
+    {
+      "Id": "00000000-0000-4000-8000-000000000009",
+      "Name": "Kavita Deshmukh",
+      "email_c": "kavita.deshmukh@email.com",
+      "phone_c": "+91-10987-65432",
+      "city_c": "Nagpur",
+      "joined_date_c": "2024-04-10",
+      "book_count_c": 2,
+      "author_id_c": "AUTH009"
+    },
+    {
+      "Id": "00000000-0000-4000-8000-000000000010",
+      "Name": "Diya Chatterjee",
+      "email_c": "diya.chatterjee@email.com",
+      "phone_c": "+91-09876-54321",
+      "city_c": "Kolkata",
+      "joined_date_c": "2023-05-22",
+      "book_count_c": 2,
+      "author_id_c": "AUTH010"
+    }
+  ]
+}
