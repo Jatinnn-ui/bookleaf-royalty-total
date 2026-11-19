@@ -178,7 +178,7 @@ export default function Notifications() {
             disabled={!selectedCount || functionLoading}
             aria-busy={functionLoading}
           >
-            {functionLoading ? 'Processing…' : 'Generate & send selected (' + selectedCount + ')'}
+            {functionLoading ? 'Processing…' : 'Generate & send bulk'}
           </button>
         </div>
       </section>
