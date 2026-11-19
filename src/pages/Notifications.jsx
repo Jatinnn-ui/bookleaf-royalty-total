@@ -86,6 +86,7 @@ export default function Notifications() {
   async function sendOne(author) {
     setSendingId(author.Id);
     const logId = crypto.randomUUID();
+
     try {
       const result = await invoke({
         log_id: logId,
@@ -98,7 +99,12 @@ export default function Notifications() {
         return false;
       }
 
-      await writeLog(author, 'Success', 'AI summary generated and forwarded to the n8n royalty-summary workflow.', result.log_id || logId);
+      await writeLog(
+        author,
+        'Success',
+        'AI summary generated and forwarded to the n8n royalty-summary workflow.',
+        result.log_id || logId
+      );
       return true;
     } catch (error) {
       await writeLog(author, 'Failed', error?.message || 'Royalty summary workflow failed.', logId);
@@ -111,10 +117,13 @@ export default function Notifications() {
 
   async function generateSelected() {
     if (!selected.length) return;
+
     const selectedAuthors = queue.filter(author => selected.includes(author.Id));
+
     for (const author of selectedAuthors) {
       await sendOne(author);
     }
+
     setSelected([]);
     toast.success(selectedAuthors.length + ' summary workflow' + (selectedAuthors.length === 1 ? '' : 's') + ' processed.');
   }
@@ -186,7 +195,14 @@ export default function Notifications() {
           <table className="data-table">
             <thead>
               <tr>
-                <th scope="col"><input type="checkbox" checked={queue.length > 0 && selected.length === queue.length} onChange={selectAll} aria-label="Select all pending authors" /></th>
+                <th scope="col">
+                  <input
+                    type="checkbox"
+                    checked={queue.length > 0 && selected.length === queue.length}
+                    onChange={selectAll}
+                    aria-label="Select all pending authors"
+                  />
+                </th>
                 <th scope="col">Author</th>
                 <th scope="col">Email</th>
                 <th scope="col">Pending</th>
@@ -259,7 +275,9 @@ export default function Notifications() {
               {(logs ?? []).map(log => (
                 <tr key={log.Id}>
                   <td data-label="Author">{log.author_name_c}</td>
-                  <td data-label="Timestamp">{log.timestamp_c ? formatLocalDate(log.timestamp_c, DATE_FORMATS.SHORT) : '—'}</td>
+                  <td data-label="Timestamp">
+                    {log.timestamp_c ? formatLocalDate(log.timestamp_c, DATE_FORMATS.SHORT) : '—'}
+                  </td>
                   <td data-label="Status">
                     <span className={'status ' + (log.status_c === 'Success' ? 'success' : 'danger')}>
                       <span className="status-dot" />
