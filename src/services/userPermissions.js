@@ -1,16 +1,16 @@
-export const PROFILE_PERMISSIONS = {
-  Admin_c: { authors_c: 'Full', books_c: 'Full' },
-  Author_c: { authors_c: 'Read', books_c: 'Read' },
+import { createPermissions } from '@/services/permissions';
+
+const PROFILES = ['Admin_c', 'Author_c'];
+
+const TABLE_PERMISSIONS = {
+  Admin_c: {
+    authors_c: { canRead: true, canCreate: true, canUpdate: true, canDelete: true },
+    books_c: { canRead: true, canCreate: true, canUpdate: true, canDelete: true },
+  },
+  Author_c: {
+    authors_c: { canRead: true, canCreate: false, canUpdate: false, canDelete: false },
+    books_c: { canRead: true, canCreate: false, canUpdate: false, canDelete: false },
+  },
 };
 
-export function getProfileMeta(profile) {
-  return { name: profile, label: profile === 'Admin_c' ? 'Admin' : 'Author' };
-}
-
-export function getTableAccess(profile, table) {
-  return PROFILE_PERMISSIONS[profile]?.[table] || 'Inaccessible';
-}
-
-export function getFieldAccess() {
-  return 'Read';
-}
+export const { getProfileMeta, getTableAccess, getFieldAccess } = createPermissions(PROFILES, TABLE_PERMISSIONS);
