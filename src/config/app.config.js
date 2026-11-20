@@ -32,7 +32,7 @@ export const AUTH_PROFILES = [
     profileSlug: 'author',
     redirectAfterAuth: '/',
     hasSignup: false,
-    reportsTo: null,
+    reportsTo: 'admin',
     authPage: {
       loginTitle: 'BookLeaf Author Portal',
       signupTitle: 'Author access',
